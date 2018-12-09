@@ -50,6 +50,8 @@ public interface ConventionCheckerExt {
 
 ```
 
+**Example**
+
 Example usage to add a new button to do something and to reset all rules defaulting the variable rule only:
 
 ```java
