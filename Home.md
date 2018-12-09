@@ -9,4 +9,5 @@ More information on the base project can be found in the project's [main page](h
 ***
 
 For information with examples regarding the Extension points provided please enter the [Extension page](https://github.com/DavidSilva77532/iscte-pa2018/wiki/Extension)
+
 For examples of the Service API please enter the [Service page](https://github.com/DavidSilva77532/iscte-pa2018/wiki/Service)
