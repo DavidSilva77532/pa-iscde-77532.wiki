@@ -8,3 +8,4 @@ More information on the base project can be found in the project's [main page](h
 
 ***
 
+For information with examples regarding the Extension points provided please enter the Extension page
