@@ -1,7 +1,7 @@
 Additional to the Extension Point, there is also a Service available.
 This service allows users to get all convention errors for: 
 * all files parsed; 
-* or for just for a specific file;
+* or just for a specific file;
 
 **Example Service usage:**
 
