@@ -1,4 +1,4 @@
-The Extension point from this components allows other to:
+The Extension point from this components allows others to:
 * Add its own profile with a set of convention rules
 
 
@@ -29,3 +29,4 @@ All possible rules are available as optional, only the profile name is required:
 * **parameter:** p_.*
 
 
+The above will enable a new profile in the profile combo to be chosen.
