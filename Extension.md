@@ -12,7 +12,7 @@ ID: ConventionCheckerExtension
 
 All possible rules are available as optional, only the profile name is required:
 
-**Example**
+**Example configuration:**
 
 * **profileName:** myProfile
 
