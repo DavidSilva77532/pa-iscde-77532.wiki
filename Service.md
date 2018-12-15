@@ -79,3 +79,62 @@ public interface ConventionCheckerService {
 }
 
 ```
+
+The above might be useful when we want to get the errors in a "one off" way, for example to generate some extract.
+In case we want to keep our plugin updated every time there is a change, then there is also a convention checker listener interface that can be implemented and added to the service:
+
+```java
+
+public interface ConventionCheckerListener {
+
+	/**
+	 * Sends the convention errors each time the processing finishes
+	 * 
+	 * @param conventionErrors all the errors found in the current processing
+	 */
+	void checkingFinished(ArrayList<LogExt> conventionErrors);
+
+}
+
+```
+
+**Example Listener usage:**
+
+Listener implementation:
+
+```java
+
+public class listener implements ConventionCheckerListener {
+
+	@Override
+	public void checkingFinished(ArrayList<LogExt> conventionErrors) {
+		for(LogExt l : conventionErrors) {
+			System.out.println(l.getValue() + " file: " + l.getFilePath());
+		}
+		
+	}
+
+}
+
+```
+
+Registering the new listener:
+
+```java
+
+public class Activator implements BundleActivator {
+	/*
+	 * (non-Javadoc)
+	 * @see org.osgi.framework.BundleActivator#start(org.osgi.framework.BundleContext)
+	 */
+	public void start(BundleContext bundleContext) throws Exception {
+		// get the service
+		ServiceReference<ConventionCheckerService> serviceReference = bundleContext.getServiceReference(ConventionCheckerService.class);
+		ConventionCheckerService test = bundleContext.getService(serviceReference);
+		
+		listener l = new listener();
+		test.addListener(l);
+	}
+}
+
+```
